@@ -251,7 +251,7 @@ console.log(result);`,
 
 const app = createWunderland({
   provider: { id: 'anthropic', apiKey: process.env.ANTHROPIC_API_KEY },
-  model: 'claude-sonnet-4-20250514',
+  model: 'claude-sonnet-5-5',
   security: {
     tier: 'strict',
     // Override individual packs beyond what the tier provides

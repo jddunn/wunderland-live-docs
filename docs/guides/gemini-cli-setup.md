@@ -54,7 +54,7 @@ Select **"Gemini CLI (Google account)"** from the menu. Wunderland will verify y
   ────────────────────
   ✓ CLI installed    /usr/local/bin/gemini (v1.0.5)
   ✓ Authenticated
-  ✓ Model available  gemini-2.5-flash
+  ✓ Model available  gemini-3.8-flash
 
   Ready to use! No API key needed.
 ```
@@ -70,7 +70,7 @@ wunderland login --provider gemini-cli
 ```json title="~/.wunderland/config.json"
 {
   "llmProvider": "gemini-cli",
-  "llmModel": "gemini-2.5-flash"
+  "llmModel": "gemini-3.8-flash"
 }
 ```
 
@@ -78,10 +78,9 @@ wunderland login --provider gemini-cli
 
 | Model | Best For | Context | Output Limit |
 |-------|---------|---------|-------------|
-| `gemini-2.5-flash` (default) | Most tasks — fast and capable | 1M | 65K |
+| `gemini-3.8-flash` (default) | Most tasks — fast and capable | 1M | 65K |
 | `gemini-2.5-pro` | Complex reasoning, deep analysis | 1M | 65K |
-| `gemini-2.0-flash` | Previous-gen, still capable | 1M | 8K |
-| `gemini-2.0-flash-lite` | Lightest, fastest | 1M | 8K |
+| `gemini-3.5-flash-lite` | Lightest, fastest | 1M | 8K |
 
 All models are **$0 per token** — your Google account handles access.
 

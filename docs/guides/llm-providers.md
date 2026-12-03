@@ -13,8 +13,8 @@ ready to go.
 | Provider | Env Var | Default Model | Streaming | Tools | Vision | Cost |
 |----------|---------|---------------|-----------|-------|--------|------|
 | **OpenAI** | `OPENAI_API_KEY` | gpt-4o | Yes | Yes | Yes | $$$ |
-| **Anthropic** | `ANTHROPIC_API_KEY` | claude-sonnet-4-20250514 | Yes | Yes | Yes | $$$ |
-| **Gemini** | `GEMINI_API_KEY` | gemini-2.5-flash | Yes | Yes | Yes | $$ |
+| **Anthropic** | `ANTHROPIC_API_KEY` | claude-sonnet-5-5 | Yes | Yes | Yes | $$$ |
+| **Gemini** | `GEMINI_API_KEY` | gemini-3.8-flash | Yes | Yes | Yes | $$ |
 | **Groq** | `GROQ_API_KEY` | llama-3.3-70b | Yes | Yes | No | $ |
 | **Together** | `TOGETHER_API_KEY` | Llama 3.3 70B | Yes | Yes | No | $ |
 | **Mistral** | `MISTRAL_API_KEY` | mistral-large | Yes | Yes | No | $$ |
@@ -44,7 +44,7 @@ wunderland chat
 
 ```bash
 wunderland config set llmProvider anthropic
-wunderland config set llmModel claude-sonnet-4-20250514
+wunderland config set llmModel claude-sonnet-5-5
 ```
 
 ## Auto-Detection
@@ -103,7 +103,7 @@ Individual agents can use different providers via `agent.config.json`:
 ```json
 {
   "llmProvider": "anthropic",
-  "llmModel": "claude-sonnet-4-20250514"
+  "llmModel": "claude-sonnet-5-5"
 }
 ```
 
