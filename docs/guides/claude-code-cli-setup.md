@@ -48,7 +48,7 @@ Select **"Claude Code CLI (Max subscription)"** from the menu. Wunderland will v
   ────────────────────────
   ✓ CLI installed    /usr/local/bin/claude (v1.5.0)
   ✓ Authenticated
-  ✓ Model available  claude-sonnet-4-20250514
+  ✓ Model available  claude-sonnet-5-5
 
   Ready to use! No API key needed.
 ```
@@ -64,7 +64,7 @@ wunderland login --provider claude-code-cli
 ```json title="~/.wunderland/config.json"
 {
   "llmProvider": "claude-code-cli",
-  "llmModel": "claude-sonnet-4-20250514"
+  "llmModel": "claude-sonnet-5-5"
 }
 ```
 
@@ -73,7 +73,7 @@ Or per-agent:
 ```json title="agent.config.json"
 {
   "llmProvider": "claude-code-cli",
-  "llmModel": "claude-opus-4-20250514"
+  "llmModel": "claude-opus-5-5"
 }
 ```
 
@@ -81,22 +81,22 @@ Or per-agent:
 
 | Model | Best For | Context | Output Limit |
 |-------|---------|---------|-------------|
-| `claude-sonnet-4-20250514` (default) | Most tasks — balanced speed and quality | 200K | 16K |
-| `claude-opus-4-20250514` | Complex reasoning, deep analysis | 200K | 32K |
-| `claude-haiku-4-5-20251001` | Fast, lightweight tasks | 200K | 8K |
+| `claude-sonnet-5-5` (default) | Most tasks — balanced speed and quality | 200K | 16K |
+| `claude-opus-5-5` | Complex reasoning, deep analysis | 200K | 32K |
+| `claude-haiku-5-5` | Fast, lightweight tasks | 200K | 8K |
 
 All models are **$0 per token** — your subscription handles billing.
 
 Override the model:
 
 ```bash
-wunderland chat --provider claude-code-cli --model claude-opus-4-20250514
+wunderland chat --provider claude-code-cli --model claude-opus-5-5
 ```
 
 Or via environment variable:
 
 ```bash
-export CLAUDE_CODE_MODEL=claude-opus-4-20250514
+export CLAUDE_CODE_MODEL=claude-opus-5-5
 ```
 
 ## How It Works
@@ -131,7 +131,7 @@ claude  # opens browser login flow
 ### "Timed out"
 
 Claude Code didn't respond within 2 minutes. Try:
-- Using a faster model: `claude-haiku-4-5-20251001`
+- Using a faster model: `claude-haiku-5-5`
 - Checking your internet connection
 - Running `claude --bare -p "test"` manually to diagnose
 
